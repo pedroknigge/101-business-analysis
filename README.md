@@ -26,7 +26,7 @@ Ask explicitly for an audit, score, rank, maturity review, or BA audit report to
 
 Ranks stay English: **Excellent** · **Good** · **Fair** · **Poor**.
 
-Install once. It lands in every coding agent the [Skills CLI](https://github.com/vercel-labs/skills) finds (Grok, Claude Code, Cursor, Codex, Windsurf, Copilot, Gemini CLI, and 70+ more).
+Install once. It lands in every coding agent the [Skills CLI](https://github.com/vercel-labs/skills) finds (Grok, Claude Code, Cursor, Codex, Windsurf, Copilot, Gemini CLI, fx, and 70+ more).
 
 ## 📦 Install (all your agents, all projects)
 
@@ -55,6 +55,7 @@ npx skills update -g -y
 In any supported agent:
 
 - `/101-business-analysis`
+- `$101-business-analysis` in [fx](https://fx.sh/docs/capabilities/skills)
 - “analiza como BA”
 - “business analysis 101”
 - “cuáles son los requisitos de verdad”
@@ -90,6 +91,28 @@ git clone https://github.com/pedroknigge/101-business-analysis.git ~/.grok/skill
 ```
 
 Symlink or copy that folder into the skills directory of each agent you use (`~/.claude/skills/`, `~/.cursor/skills/`, `~/.codex/skills/`, `~/.agents/skills/`, …). Prefer `npx skills add` so updates stay one command.
+
+### fx
+
+[fx](https://github.com/vercel-labs/fx) (stable v0.0.21) loads skills from `~/.agents/skills/` and `~/.fx/skills/`. Copy the skill folder; do not symlink it. fx does not follow symbolic links in `~/.fx/skills/`.
+
+```bash
+git clone https://github.com/pedroknigge/101-business-analysis.git ~/.agents/skills/101-business-analysis
+```
+
+Or copy into fx’s own skills directory:
+
+```bash
+git clone https://github.com/pedroknigge/101-business-analysis.git ~/.fx/skills/101-business-analysis
+```
+
+With Node, target fx through the Skills CLI:
+
+```bash
+npx skills add pedroknigge/101-business-analysis -a fx -g -y --copy
+```
+
+Invoke with `$101-business-analysis`. Confirm the files load with `fx doctor skills`; `/skills` lists the installed skill.
 
 Source of truth for this checkout is this repo — not a host `~/.grok/skills` copy.
 
