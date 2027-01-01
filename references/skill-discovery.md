@@ -6,8 +6,8 @@ How agents detect that Business Analysis 101 is installed and current. **No sile
 
 | Signal | Meaning |
 |--------|---------|
-| Skill path exists | `~/.agents/skills/101-business-analysis/SKILL.md`, `~/.claude/skills/…`, `~/.grok/skills/…`, or a clone |
-| Host skill list | `npx skills list` / agent UI shows `101-business-analysis` |
+| Skill path exists | `~/.agents/skills/101-business-analysis/SKILL.md`, `~/.fx/skills/…`, `~/.claude/skills/…`, `~/.grok/skills/…`, or a clone |
+| Host skill list | `npx skills list` / fx `/skills` / agent UI shows `101-business-analysis`; `fx doctor skills` reports skill files that fail to load |
 | Version | `VERSION` (one line) or YAML `metadata.version` in `SKILL.md` |
 
 Announce when relevant:

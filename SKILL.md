@@ -29,7 +29,7 @@ Analyze **anything** as a Business Analyst: a local repo, a PRD, a feature reque
 
 ## Skill discovery
 
-For install, update, or diagnostic requests, announce `Business Analysis 101: installed | version: <VERSION or frontmatter> | path: <skill dir>`. `<this-skill>` is the directory that contains this `SKILL.md` (`~/.agents/skills/101-business-analysis`, `~/.claude/skills/…`, `~/.grok/skills/…`, or the clone). Never assume Claude-only. If local version < published 0.3.0 on GitHub `pedroknigge/101-business-analysis`, suggest `npx skills update 101-business-analysis -g -y`. No silent auto-patch. Details: `references/skill-discovery.md`.
+For install, update, or diagnostic requests, announce `Business Analysis 101: installed | version: <VERSION or frontmatter> | path: <skill dir>`. `<this-skill>` is the directory that contains this `SKILL.md` (`~/.agents/skills/101-business-analysis`, `~/.fx/skills/…`, `~/.claude/skills/…`, `~/.grok/skills/…`, or the clone). Never assume Claude-only. If local version < published 0.3.0 on GitHub `pedroknigge/101-business-analysis`, suggest `npx skills update 101-business-analysis -g -y`. No silent auto-patch. Details: `references/skill-discovery.md`.
 
 ## Modes
 
